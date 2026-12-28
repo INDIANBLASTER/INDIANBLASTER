@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://github.com/INDIANBLASTER.png" width="150" style="border-radius: 50%;" />
+<img src="https://github.com/Divyanshu Kumar Sinha.png" width="150" style="border-radius: 50%;" />
 
-# INDIANBLASTER
+# Divyanshu Kumar Sinha
 
 ### 👨‍💻 B.Tech CSE Student | Aspiring Software Developer
 
